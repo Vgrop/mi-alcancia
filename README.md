@@ -2,6 +2,6 @@
 
 App para Android para llevar tus ingresos, gastos y ahorro del mes. Tus datos se guardan solo en tu teléfono.
 
-[Descargar la app (versión 1.0.0)](https://github.com/Vgrop/mi-alcancia/raw/main/Mi-Alcancia.apk)
+[Descargar la app (versión 1.1.0)](https://github.com/Vgrop/mi-alcancia/raw/main/Mi-Alcancia.apk)
 
 Ábrela desde Descargas y, si Android lo pide, permite instalar apps de esa fuente.
