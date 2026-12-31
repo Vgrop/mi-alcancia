@@ -11,3 +11,9 @@ App para Android para llevar tus ingresos, gastos y ahorro del mes. Tus datos se
 App para Android para llevar tu ciclo menstrual, en español e inglés. Tus datos se guardan solo en tu teléfono. Las fechas son aproximadas y no sirve como método anticonceptivo.
 
 [Descargar la app (versión 1.0.0)](https://github.com/Vgrop/mi-alcancia/raw/main/Mi-Luna.apk)
+
+# Ligero
+
+App para Android para liberar espacio: caché, apps que no usas y archivos olvidados. Nada se borra sin que lo confirmes y tus archivos no salen de tu teléfono.
+
+[Descargar la app (versión 1.0.0)](https://github.com/Vgrop/mi-alcancia/raw/main/Ligero.apk)
