@@ -28,4 +28,4 @@ App para Android para crear stickers con tus videos y fotos, también con sonido
 
 App para Android para mostrar un mensaje con letras gigantes sobre fondo negro y que se lea desde lejos.
 
-[Descargar la app (versión 1.0.0)](https://github.com/Vgrop/mi-alcancia/raw/main/Letrazo.apk)
+[Descargar la app (versión 1.0.1)](https://github.com/Vgrop/mi-alcancia/raw/main/Letrazo.apk)
