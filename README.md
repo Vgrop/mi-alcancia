@@ -23,3 +23,9 @@ App para Android para liberar espacio: caché, apps que no usas y archivos olvid
 App para Android para crear stickers con tus videos y fotos, también con sonido, y agregarlos a WhatsApp. Pegao no es de WhatsApp ni está asociada con WhatsApp.
 
 [Descargar la app (versión 1.0.0)](https://github.com/Vgrop/mi-alcancia/raw/main/Pegao.apk)
+
+# Letrazo
+
+App para Android para mostrar un mensaje con letras gigantes sobre fondo negro y que se lea desde lejos.
+
+[Descargar la app (versión 1.0.0)](https://github.com/Vgrop/mi-alcancia/raw/main/Letrazo.apk)
